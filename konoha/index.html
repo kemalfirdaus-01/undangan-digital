@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Undangan Jiraiya & Tsunade</title>
+<meta name="claude:search" content="Contoh undangan pernikahan digital bertema desa ninja untuk Jiraiya dan Tsunade di Balai Desa Konoha, 1 Januari 2027. Tamu membuka gulungan, mendengar musik latar, melihat hitung mundur, lokasi, kisah, galeri, mengirim ucapan dan RSVP, serta menyalin rekening amplop digital. Tampilan senja jingga dengan daun berguguran, shuriken, kunai, dan gulungan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;800&family=Zen+Kaku+Gothic+New:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: hangat, romantis, sedikit jenaka ala desa ninja
+   IDEA: gulungan rahasia ninja yang dibuka tamu
+   PICTURE: senja di atas desa bertebing, gerbang kayu, dua kunai bersilang membentuk hati
+   COLOUR+TYPE: jingga senja, nila malam, hijau daun; Shippori Mincho + Zen Kaku Gothic
+   LAYOUT: satu kolom HP, pita penuh, gulungan kertas sebagai kartu */
+:root{color-scheme:light dark;--bg:light-dark(#fbf3e6,#17121f);--ink:light-dark(#2a1d17,#f5e9d8);--soft:light-dark(#6b5444,#c9b7a2);--or:#f07a1a;--or2:#ffb347;--nila:#2b2140;--leaf:#4f8a3c;--paper:light-dark(#fff8ec,#241b2e);--line:light-dark(#e3cfb2,#3d3049)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Zen Kaku Gothic New",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Shippori Mincho",serif;line-height:1.1;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,7vw,40px);color:var(--or)}
+.wrap{max-width:560px;margin:0 auto}
+.band{padding:56px max(5vw,18px);position:relative}
+.c{text-align:center}
+button,.btn{font:700 16px "Zen Kaku Gothic New",sans-serif;min-height:46px;padding:0 22px;border-radius:999px;border:0;background:var(--or);color:#fff;cursor:pointer;display:inline-flex;align-items:center;gap:8px;text-decoration:none}
+button:focus-visible,.btn:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--or2);outline-offset:2px}
+.ghost{background:transparent;color:var(--or);border:2px solid var(--or)}
+/* cover */
+#cover{position:fixed;inset:0;z-index:20;display:grid;place-items:center;background:linear-gradient(#2b2140e6,#2b214066 40%,#2b2140f2 75%),url(aset/nikah1.jpg) center top/cover #2b2140;color:#fff;text-align:center;padding:24px;transition:transform 1s cubic-bezier(.7,0,.3,1)}
+#cover.open{transform:translateY(-105%)}
+#cover .to{opacity:.85;font-size:14px}#cover .tamu{font:800 24px "Shippori Mincho",serif;margin:4px 0 18px}
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;align-items:center;text-align:center;background:linear-gradient(#2b2140 0%,#6d3550 40%,#f07a1a 78%,#ffb347 100%);color:#fff;padding:12svh 0 0;overflow:hidden;position:relative}
+.hero .photo{width:min(100%,560px);margin-top:22px;position:relative}.hero .photo img{display:block;width:100%;aspect-ratio:9/13;object-fit:cover;object-position:top;-webkit-mask:linear-gradient(transparent,#000 12%);mask:linear-gradient(transparent,#000 12%)}
+.hero .txt{position:relative;z-index:2}
+.hero h1{font-size:clamp(46px,13vw,76px)}
+.hero .amp{color:var(--or2);display:block;font-size:.55em;margin:4px 0}
+.kicker{font-size:14px;opacity:.9;margin-bottom:8px}
+.date{font:800 20px "Shippori Mincho",serif;margin-top:14px}
+/* daun jatuh */
+.leaf{position:fixed;top:-30px;width:18px;height:18px;z-index:5;pointer-events:none;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(var(--dx),110vh) rotate(720deg)}}
+@media(prefers-reduced-motion:reduce){.leaf{display:none}#cover{transition:none}}
+/* gulungan */
+.scroll-card{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:28px 20px;position:relative;margin:22px 0;box-shadow:0 10px 30px -18px #0006}
+.scroll-card::before,.scroll-card::after{content:"";position:absolute;left:-8px;right:-8px;height:14px;background:linear-gradient(#a0522d,#6b3420);border-radius:7px}
+.scroll-card::before{top:-7px}.scroll-card::after{bottom:-7px}
+.div{display:flex;align-items:center;gap:12px;justify-content:center;margin:10px 0 18px;color:var(--or)}
+.div i{flex:1;height:1px;background:var(--line);max-width:90px}
+.duo{display:grid;gap:14px}
+.person h3{font-size:30px}.person p{margin:4px 0;color:var(--soft)}
+.badge img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:50%}.badge{width:120px;height:120px;overflow:hidden;margin:0 auto 10px;border-radius:50%;background:var(--nila);display:grid;place-items:center;border:3px solid var(--or)}
+.cd{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:18px 0}
+.cd div{background:var(--nila);color:#fff;border-radius:10px;padding:12px 4px}
+.cd b{display:block;font:800 clamp(24px,7vw,34px) "Shippori Mincho",serif;color:var(--or2)}
+.cd span{font-size:13px}
+.ev{display:grid;grid-template-columns:5.2em 1fr;gap:4px 14px;text-align:left;margin:14px 0}
+.ev b{font:800 22px "Shippori Mincho",serif;color:var(--or);white-space:nowrap}
+.tl{list-style:none;padding:0;margin:0;text-align:left;border-left:2px dashed var(--or);padding-left:18px}
+.tl li{margin:0 0 18px;position:relative}.tl li::before{content:"";position:absolute;left:-26px;top:5px;width:14px;height:14px;background:var(--or);transform:rotate(45deg)}
+.tl b{color:var(--or)}
+.gal{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.gal figure{flex:0 0 78%;scroll-snap-align:center;margin:0;aspect-ratio:4/5;border-radius:10px;overflow:hidden;background:var(--nila);display:grid;place-items:center;color:#fff;position:relative}
+.gal img{width:100%;height:100%;object-fit:cover;object-position:top}.gal figcaption{text-shadow:0 1px 4px #000;position:absolute;bottom:10px;left:0;right:0;font-size:13px;opacity:.9}
+.galnav{display:flex;gap:8px;justify-content:center;margin-top:10px}
+form{display:grid;gap:10px;text-align:left}
+label{font-size:14px;font-weight:700}
+input,textarea,select{font:16px inherit;font-family:inherit;width:100%;padding:12px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.wish{border-bottom:1px solid var(--line);padding:10px 0;text-align:left}.wish b{color:var(--or)}.wish small{color:var(--soft)}
+.rek{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;background:var(--bg);border:1px dashed var(--or);border-radius:10px;padding:14px;margin:10px 0;text-align:left}
+.note{font-size:13px;color:var(--soft)}
+footer{background:var(--nila);color:#f5e9d8;text-align:center;padding:40px 18px 90px}
+#mus{position:fixed;right:16px;bottom:16px;z-index:15;width:52px;height:52px;padding:0;justify-content:center;border-radius:50%;box-shadow:0 6px 18px #0005}
+#mus.on svg{animation:spin 4s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.toast{position:fixed;left:50%;bottom:84px;transform:translateX(-50%);background:var(--nila);color:#fff;padding:10px 16px;border-radius:999px;font-size:14px;opacity:0;transition:.3s;z-index:30}
+.toast.s{opacity:1}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+ <defs>
+  <symbol id="shu" viewBox="-12 -12 24 24"><path d="M0-11 3-3 11 0 3 3 0 11-3 3-11 0-3-3Z" fill="currentColor"/><circle r="2.2" fill="var(--bg)"/></symbol>
+  <symbol id="kunai" viewBox="0 0 20 80"><path d="M10 0 18 26 12 30H8L2 26Z" fill="#cfd6dd"/><path d="M10 0 18 26 12 30H10Z" fill="#9aa4ad"/><rect x="8" y="30" width="4" height="34" fill="#3a2a22"/><path d="M8 34h4M8 40h4M8 46h4M8 52h4M8 58h4" stroke="#c8a27a" stroke-width="2"/><circle cx="10" cy="70" r="6" fill="none" stroke="#cfd6dd" stroke-width="3"/></symbol>
+  <symbol id="daun" viewBox="0 0 20 20"><path d="M2 18C2 8 8 2 18 2 18 12 12 18 2 18Z" fill="currentColor"/><path d="M2 18 14 6" stroke="#0003" stroke-width="1.2"/></symbol>
+ </defs>
+</svg>
+
+<div id="cover">
+ <div>
+  <svg width="70" height="70" style="color:#ffb347"><use href="#shu"/></svg>
+  <p class="kicker" style="margin-top:12px">Gulungan undangan pernikahan</p>
+  <h1 style="font-size:clamp(40px,11vw,60px)">Jiraiya <span style="color:#ffb347">&</span> Tsunade</h1>
+  <p class="to" style="margin-top:22px">Kepada Yth. Bapak/Ibu/Saudara/i</p>
+  <p class="tamu" id="tamu">Tamu Undangan</p>
+  <button id="buka" type="button"><svg width="18" height="18"><use href="#shu"/></svg>Buka gulungan</button>
+ </div>
+</div>
+
+<header class="hero">
+ <div class="txt">
+  <p class="kicker">The Wedding of</p>
+  <h1>Jiraiya<span class="amp">&</span>Tsunade</h1>
+  <p class="date">Jumat, 1 Januari 2027</p>
+  <p class="kicker" style="margin:4px 0 0">Balai Desa Konoha</p>
+ </div>
+ <div class="photo"><img src="aset/nikah2.jpg" alt="Ilustrasi Jiraiya dan Tsunade berpegangan tangan di pelaminan"></div>
+</header>
+
+<main class="wrap">
+ <section class="band c">
+  <p style="font-family:'Shippori Mincho',serif;font-size:19px;line-height:1.7">"Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu pasangan dari jenismu sendiri, agar kamu merasa tenteram kepadanya, dan dijadikan-Nya di antaramu rasa kasih dan sayang."</p>
+  <p class="note">QS. Ar-Rum: 21</p>
+ </section>
+
+ <section class="band c">
+  <h2>Kedua mempelai</h2>
+  <div class="div"><i></i><svg width="18" height="18"><use href="#shu"/></svg><i></i></div>
+  <div class="duo">
+   <div class="scroll-card person">
+    <div class="badge"><img src="aset/jiraiya.jpg" alt="Jiraiya" style="transform:scale(2.3);transform-origin:50% 21%"></div>
+    <h3>Jiraiya</h3><p>Sang Sannin Katak, penulis buku petualangan</p><p class="note">Putra dari keluarga besar Desa Konoha</p>
+   </div>
+   <p style="font:800 34px 'Shippori Mincho',serif;color:var(--or);margin:0">&</p>
+   <div class="scroll-card person">
+    <div class="badge"><img src="aset/tsunade.jpg" alt="Tsunade" style="transform:scale(2.6);transform-origin:56% 13%;background:#fff"></div>
+    <h3>Tsunade</h3><p>Sang Sannin Siput, ahli pengobatan desa</p><p class="note">Putri dari keluarga besar Desa Konoha</p>
+   </div>
+  </div>
+ </section>
+
+ <section class="band c">
+  <h2>Menuju hari bahagia</h2>
+  <div class="cd" id="cd"><div><b id="d">0</b><span>Hari</span></div><div><b id="h">0</b><span>Jam</span></div><div><b id="m">0</b><span>Menit</span></div><div><b id="s">0</b><span>Detik</span></div></div>
+  <div class="scroll-card">
+   <div class="ev"><b>08.00</b><div><strong>Akad nikah</strong><br><span class="note">Jumat, 1 Januari 2027</span></div>
+   <b>10.00</b><div><strong>Resepsi</strong><br><span class="note">Sampai selesai</span></div></div>
+   <p style="margin:6px 0 14px"><strong>Balai Desa Konoha</strong><br><span class="note">Jalan Gerbang Utama, di kaki Tebing Wajah Hokage</span></p>
+   <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Balai+Desa" target="_blank" rel="noopener">Buka peta lokasi</a>
+  </div>
+ </section>
+
+ <section class="band c">
+  <h2>Kisah kami</h2>
+  <div class="div"><i></i><svg width="18" height="18"><use href="#shu"/></svg><i></i></div>
+  <ul class="tl">
+   <li><b>Masa akademi</b><br>Satu tim di bawah guru yang sama. Dia sering usil, aku sering memukulnya.</li>
+   <li><b>Puluhan tahun berpisah</b><br>Dia berkelana menulis buku, aku berkelana mengobati orang. Surat tetap datang.</li>
+   <li><b>Kembali ke desa</b><br>Dia akhirnya berhenti bercanda dan bertanya dengan sungguh-sungguh.</li>
+   <li><b>1 Januari 2027</b><br>Kami memilih menua bersama di desa yang kami jaga.</li>
+  </ul>
+ </section>
+
+ <section class="band c">
+  <h2>Galeri</h2>
+  <div class="div"><i></i><svg width="18" height="18"><use href="#shu"/></svg><i></i></div>
+  <div class="gal" id="gal"></div>
+  <div class="galnav"><button class="ghost" id="prev" type="button" aria-label="Foto sebelumnya">‹</button><button class="ghost" id="next" type="button" aria-label="Foto berikutnya">›</button></div>
+  <p class="note">Contoh: nanti diganti foto prewedding asli.</p>
+ </section>
+
+ <section class="band c">
+  <h2>Ucapan & kehadiran</h2>
+  <div class="scroll-card">
+   <form id="rsvp">
+    <label for="nm">Nama</label><input id="nm" required maxlength="40">
+    <label for="hd">Kehadiran</label><select id="hd"><option>Hadir</option><option>Belum pasti</option><option>Tidak hadir</option></select>
+    <label for="uc">Ucapan & doa</label><textarea id="uc" rows="3" required maxlength="300"></textarea>
+    <button type="submit">Kirim ucapan</button>
+   </form>
+   <p class="note">Contoh: di versi asli ucapan tersimpan ke Google Sheet dan tampil untuk semua tamu.</p>
+   <div id="wishes"></div>
+  </div>
+ </section>
+
+ <section class="band c">
+  <h2>Amplop digital</h2>
+  <p>Doa restu Anda adalah hadiah terindah. Bila ingin memberi tanda kasih:</p>
+  <div class="rek"><div><strong>Bank Konoha</strong><br><span id="no">1234 5678 90</span><br><span class="note">a.n. Jiraiya</span></div><button type="button" data-copy="1234567890">Salin</button></div>
+  <div class="rek"><div><strong>Dompet digital</strong><br><span>0812 0000 0000</span><br><span class="note">a.n. Tsunade</span></div><button type="button" data-copy="081200000000">Salin</button></div>
+  <p class="note">Nomor contoh, bukan rekening asli.</p>
+ </section>
+</main>
+
+<footer>
+ <svg width="40" height="40" style="color:var(--or2)"><use href="#shu"/></svg>
+ <p style="font:800 26px 'Shippori Mincho',serif;margin:10px 0">Jiraiya & Tsunade</p>
+ <p>Merupakan kehormatan bagi kami bila Anda berkenan hadir dan memberi doa restu.</p>
+ <p class="note" style="color:#c9b7a2">Contoh undangan digital, data fiktif. Foto dan lagu hanya untuk contoh pribadi.</p>
+</footer>
+
+<button id="mus" type="button" aria-label="Musik latar"><svg width="26" height="26" style="color:#fff"><use href="#shu"/></svg></button>
+<div class="toast" id="toast"></div>
+<audio id="au" src="aset/backsound.mp3" loop preload="auto"></audio>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const toast=t=>{const e=$('#toast');e.textContent=t;e.classList.add('s');setTimeout(()=>e.classList.remove('s'),1800)};
+
+// nama tamu dari ?to= (atau #nama untuk viewer yang membuang query)
+let tamu='';try{tamu=new URLSearchParams(location.search).get('to')||decodeURIComponent(location.hash.slice(1)).replace(/-/g,' ')}catch(e){}
+if(tamu)$('#tamu').textContent=tamu.slice(0,60);
+
+// daun berguguran
+const warna=['#f07a1a','#ffb347','#4f8a3c','#c0582b'];
+for(let i=0;i<14;i++){const s=document.createElementNS('http://www.w3.org/2000/svg','svg');s.setAttribute('class','leaf');s.innerHTML='<use href="#daun"/>';s.style.cssText=`left:${Math.random()*100}vw;color:${warna[i%4]};animation-duration:${9+Math.random()*9}s;animation-delay:${-Math.random()*15}s;--dx:${(Math.random()*120-60)}px`;document.body.appendChild(s)}
+
+// hitung mundur ke 1 Jan 2027 08.00 WITA
+const T=new Date('2027-01-01T08:00:00+08:00').getTime();
+const tick=()=>{let x=Math.max(0,T-Date.now())/1000;$('#d').textContent=Math.floor(x/86400);$('#h').textContent=Math.floor(x%86400/3600);$('#m').textContent=Math.floor(x%3600/60);$('#s').textContent=Math.floor(x%60)};
+tick();setInterval(tick,1000);
+
+// galeri contoh
+const foto=[['nikah1','Di bawah gapura bunga'],['nikah2','Janji suci'],['jiraiya','Sang Sannin Katak'],['tsunade','Sang Sannin Siput']];
+$('#gal').innerHTML=foto.map(([s,c])=>`<figure><img src="aset/${s}.jpg" alt="${c}" loading="lazy"><figcaption>${c}</figcaption></figure>`).join('');
+const geser=d=>{const g=$('#gal');g.scrollBy({left:d*g.clientWidth*.8,behavior:'smooth'})};
+$('#prev').onclick=()=>geser(-1);$('#next').onclick=()=>geser(1);
+
+// ucapan (contoh lokal)
+let W=[{n:'Naruto',h:'Hadir',u:'Selamat Guru Genit dan Nenek! Akhirnya, dattebayo!'},{n:'Shizune',h:'Hadir',u:'Barakallah, semoga sakinah mawaddah warahmah.'}];
+try{W=JSON.parse(localStorage.getItem('ucapan-jt'))||W}catch(e){}
+const draw=()=>$('#wishes').innerHTML=W.map(w=>`<div class="wish"><b>${esc(w.n)}</b> <small>${esc(w.h)}</small><br>${esc(w.u)}</div>`).join('');
+draw();
+$('#rsvp').onsubmit=e=>{e.preventDefault();W.unshift({n:$('#nm').value.trim(),h:$('#hd').value,u:$('#uc').value.trim()});try{localStorage.setItem('ucapan-jt',JSON.stringify(W))}catch(e){}draw();e.target.reset();toast('Terima kasih atas doanya')};
+
+document.querySelectorAll('[data-copy]').forEach(b=>b.onclick=()=>navigator.clipboard.writeText(b.dataset.copy).then(()=>toast('Nomor disalin'),()=>toast('Salin manual ya')));
+
+// musik latar dari file
+const au=$('#au');let playing=false;
+const start=()=>au.play().then(()=>{playing=true;$('#mus').classList.add('on')}).catch(()=>{});
+const stop=()=>{au.pause();playing=false;$('#mus').classList.remove('on')};
+$('#mus').onclick=()=>playing?stop():start();
+$('#buka').onclick=()=>{$('#cover').classList.add('open');start()};
+}
+</script>
+</body>
+</html>
