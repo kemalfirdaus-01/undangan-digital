@@ -20,7 +20,7 @@ window.U={
  amplop:[{bank:'Bank BCA',no:'1234 5678 90',an:'Raka Aditya Pratama'},{bank:'DANA',no:'0812 0000 0000',an:'Nadia Putri Rahmawati'}],
  alamatKado:'Jl. Melati No. 12, Denpasar',
  contohUcapan:[{n:'Dimas',h:'Hadir',j:'2',u:'Barakallahu lakuma wa baraka alaikuma. Semoga sakinah, mawaddah, warahmah!'},{n:'Keluarga Bu Rina',h:'Hadir',j:'4',u:'Selamat menempuh hidup baru, semoga langgeng sampai kakek nenek.'}],
- rsvpUrl:'',lagu:'',
+ rsvpUrl:'',lagu:'../konoha/aset/backsound.mp3',
  penutup:'Kami yang berbahagia,',
  kredit:'Contoh undangan, data fiktif. <a href="../">Lihat tema lain</a>'
 };
