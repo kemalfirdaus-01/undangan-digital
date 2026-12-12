@@ -1,1 +1,64 @@
-﻿<!DOCTYPE html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=konoha/"><title>Undangan Digital</title><a href="konoha/">Lihat contoh undangan</a>
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Katalog Undangan Digital</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Jost:wght@400;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#faf6ef;color:#2f2820;font:16px/1.6 "Jost",system-ui,sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:48px 20px 72px}
+h1{font:600 clamp(34px,8vw,52px)/1.05 "Cormorant Garamond",serif;margin:0 0 10px;color:#7a5a2e}
+.lead{color:#6d5f4f;max-width:560px;margin:0 0 28px}
+label{font-size:14px;font-weight:600;display:block;margin-bottom:6px}
+.nama{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:32px;max-width:520px}
+.nama input{flex:1 1 220px;font:16px "Jost",sans-serif;padding:12px 14px;border:1px solid #e0d2b8;border-radius:10px;background:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:22px}
+.k{background:#fff;border:1px solid #eadfca;border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.k img{width:100%;aspect-ratio:9/16;object-fit:cover;object-position:top;display:block;background:#eee}
+.k div{padding:14px 16px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.k h2{font:600 22px "Cormorant Garamond",serif;margin:0}
+.k p{margin:0;color:#6d5f4f;font-size:14px;flex:1}
+.btn{display:inline-flex;justify-content:center;align-items:center;min-height:44px;border-radius:999px;background:#a8844a;color:#fff;text-decoration:none;font-weight:600;font-size:15px;margin-top:8px}
+.btn:focus-visible,input:focus-visible{outline:3px solid #a8844a;outline-offset:2px}
+.tag{font-size:12px;background:#f3ebdd;color:#7a5a2e;border-radius:999px;padding:2px 10px;align-self:flex-start}
+.harga{margin-top:48px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}
+.harga div{background:#fff;border:1px solid #eadfca;border-radius:14px;padding:18px}
+.harga b{font:600 26px "Cormorant Garamond",serif;color:#7a5a2e;white-space:nowrap}
+.harga h3{margin:0;font-size:16px}
+.harga p{margin:6px 0 0;font-size:14px;color:#6d5f4f}
+.note{font-size:13px;color:#8a7c6b;margin-top:28px}
+</style>
+</head>
+<body>
+<div class="wrap">
+ <h1>Undangan Digital</h1>
+ <p class="lead">Undangan pernikahan berbentuk website, cukup dikirim lewat WhatsApp. Ada nama tamu, hitung mundur, peta, galeri, ucapan &amp; RSVP, dan amplop digital. Ketik nama Anda lalu buka contohnya.</p>
+ <label for="tamu">Coba dengan nama Anda</label>
+ <div class="nama"><input id="tamu" placeholder="Misal: Bapak Budi" maxlength="40"></div>
+ <div class="grid" id="grid"></div>
+ <div class="harga">
+  <div><h3>Paket Hemat</h3><b>Rp49.000</b><p>Pilih tema, data acara, peta, 1 foto, musik, nama tamu tanpa batas. Aktif 6 bulan.</p></div>
+  <div><h3>Paket Premium</h3><b>Rp99.000</b><p>Plus galeri 10 foto, lagu pilihan, kisah cinta, RSVP &amp; ucapan, amplop digital. Aktif 1 tahun.</p></div>
+  <div><h3>Paket Eksklusif</h3><b>Rp199.000</b><p>Plus tema custom sesuai permintaan, galeri tanpa batas, live streaming, rekap RSVP. Aktif 2 tahun.</p></div>
+ </div>
+ <p class="note">Semua nama dan data pada contoh adalah fiktif.</p>
+</div>
+<script>
+{
+const T=[
+ ['elegan-emas','Elegan Emas','Krem dan emas, garis bunga halus. Klasik untuk resepsi gedung.','Terlaris'],
+ ['islami-zamrud','Islami Zamrud','Hijau zamrud dengan lentera dan lengkung mihrab. Tenang dan syahdu.','Islami'],
+ ['jawa-sogan','Jawa Sogan','Coklat sogan dengan motif kawung. Cocok untuk adat Jawa.','Adat'],
+ ['simple-sage','Simple Sage','Putih bersih dengan ranting hijau. Minimalis dan modern.','Minimalis'],
+ ['konoha','Tema Custom: Konoha','Contoh tema custom bertema anime ninja, lengkap dengan foto dan lagu.','Eksklusif']];
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const g=document.getElementById('grid'), inp=document.getElementById('tamu');
+const gambar=()=>{const n=inp.value.trim()||'Tamu Undangan';g.innerHTML=T.map(([s,j,k,t])=>`<article class="k"><img src="_inti/thumb-${s}.jpg" alt="Sampul tema ${esc(j)}" loading="lazy"><div><span class="tag">${esc(t)}</span><h2>${esc(j)}</h2><p>${esc(k)}</p><a class="btn" href="${s}/?to=${encodeURIComponent(n)}" target="_blank" rel="noopener">Lihat contoh</a></div></article>`).join('')};
+inp.addEventListener('input',gambar);gambar();
+}
+</script>
+</body>
+</html>

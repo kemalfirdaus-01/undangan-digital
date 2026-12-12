@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Undangan Pernikahan · Elegan Emas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;600&family=Amiri&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../_inti/inti.css">
+<style>
+:root{--bg:#faf6ef;--bg2:#f3ebdd;--ink:#3b3226;--soft:#7a6c5a;--acc:#a8844a;--acc-ink:#fff;--card:#fffdf8;--line:#e6d7bd;
+ --f-nama:"Great Vibes",cursive;--f-judul:"Cormorant Garamond",serif;--f-teks:"Jost",system-ui,sans-serif;--w-judul:600;
+ --sampul-bg:radial-gradient(circle at 50% 40%,#fffdf8,#f1e6d2)}
+.hero{background:radial-gradient(circle at 50% 35%,#fffdf8,#f3ebdd)}
+.hero .isi::before{content:"";position:absolute;inset:-26px -18px;border:1.5px solid var(--acc);border-radius:200px 200px 16px 16px;opacity:.5;z-index:-1}
+</style>
+</head>
+<body>
+<script src="../_inti/contoh.js"></script>
+<script>
+U.tema={
+ hiasan:`<svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+  <path d="M200 6C150 10 110 40 92 92 74 144 30 170 4 196"/><path d="M200 30C160 36 132 60 120 100"/>
+  ${[[150,20,-30],[124,40,-40],[104,66,-50],[92,96,-62],[80,126,-70],[60,152,-80],[36,176,-90]].map(([x,y,r])=>`<path transform="translate(${x} ${y}) rotate(${r})" d="M0 0C6-12 20-14 26-8 20 2 8 6 0 0Z" fill="currentColor" fill-opacity=".18"/>`).join('')}
+  <g transform="translate(168 42)"><circle r="7" fill="currentColor" fill-opacity=".25"/>${[0,72,144,216,288].map(a=>`<ellipse rx="6" ry="11" transform="rotate(${a}) translate(0 -12)" fill="currentColor" fill-opacity=".12"/>`).join('')}</g>
+  <g transform="translate(118 104)"><circle r="5" fill="currentColor" fill-opacity=".25"/>${[0,72,144,216,288].map(a=>`<ellipse rx="4" ry="8" transform="rotate(${a}) translate(0 -9)" fill="currentColor" fill-opacity=".12"/>`).join('')}</g></svg>`,
+ pembatas:`<svg viewBox="0 0 160 20" fill="none" stroke="currentColor" aria-hidden="true"><path d="M0 10H62M98 10H160"/><path d="M80 2 88 10 80 18 72 10Z" fill="currentColor" fill-opacity=".25"/><path d="M62 10C66 4 70 4 72 10M98 10C94 4 90 4 88 10"/></svg>`
+};
+U.synth={tempo:72,suara:'sine'};
+</script>
+<script src="../_inti/inti.js"></script>
+</body>
+</html>

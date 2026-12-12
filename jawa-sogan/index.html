@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Undangan Pernikahan · Jawa Sogan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cinzel:wght@500;600&family=Lora:wght@400;600&family=Amiri&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../_inti/inti.css">
+<style>
+:root{--bg:#f4ead8;--bg2:#ead8ba;--ink:#3a2416;--soft:#6e5238;--acc:#7a4520;--acc-ink:#fff6e8;--card:#fbf4e6;--line:#d6bb92;--rad:6px;
+ --f-nama:"Alex Brush",cursive;--f-judul:"Cinzel",serif;--f-teks:"Lora",serif;--w-judul:600;
+ --kawung:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 48 48'%3E%3Cg fill='%237a4520' fill-opacity='.13'%3E%3Cellipse cx='24' cy='12' rx='7' ry='11'/%3E%3Cellipse cx='24' cy='36' rx='7' ry='11'/%3E%3Cellipse cx='12' cy='24' rx='11' ry='7'/%3E%3Cellipse cx='36' cy='24' rx='11' ry='7'/%3E%3C/g%3E%3Ccircle cx='24' cy='24' r='2.5' fill='%237a4520' fill-opacity='.3'/%3E%3C/svg%3E");
+ --sampul-bg:var(--kawung) #f4ead8;--hero-bg:var(--kawung) #f4ead8}
+#sampul .isi,.hero .isi{background:#fbf4e6;border:2px solid var(--acc);outline:6px double var(--line);outline-offset:6px;padding:34px 22px;border-radius:6px;max-width:400px}
+.alt{background:var(--bg2)}
+.hiasan.ka,.hiasan.ki{width:min(40vw,170px)}
+</style>
+</head>
+<body>
+<script src="../_inti/contoh.js"></script>
+<script>
+U.tema={
+ hiasan:`<svg viewBox="0 0 160 160" aria-hidden="true"><g fill="currentColor">
+  <path d="M160 0V160C150 120 120 90 80 80 40 70 10 40 0 0Z" fill-opacity=".9"/>
+  <path d="M150 0V130C140 100 116 80 84 72 52 64 24 40 14 0Z" fill="#f4ead8" fill-opacity=".9"/>
+  <g fill-opacity=".85">${[[120,30],[96,46],[130,62]].map(([x,y])=>`<g transform="translate(${x} ${y})"><ellipse cx="0" cy="-8" rx="4" ry="7"/><ellipse cx="0" cy="8" rx="4" ry="7"/><ellipse cx="-8" cy="0" rx="7" ry="4"/><ellipse cx="8" cy="0" rx="7" ry="4"/></g>`).join('')}</g></g></svg>`,
+ pembatas:`<svg viewBox="0 0 160 24" aria-hidden="true"><path d="M0 12H50M110 12H160" stroke="currentColor"/>${[62,80,98].map(x=>`<g transform="translate(${x} 12)" fill="currentColor" fill-opacity=".55"><ellipse cy="-5" rx="3" ry="5"/><ellipse cy="5" rx="3" ry="5"/><ellipse cx="-5" rx="5" ry="3"/><ellipse cx="5" rx="5" ry="3"/></g>`).join('')}</svg>`
+};
+U.synth={tempo:60,suara:'triangle',geser:-5,akor:[[60,63,67],[58,62,65],[56,60,63],[55,58,62]],melodi:[72,0,75,74,72,0,67,0,68,0,67,65,63,0,0,0, 67,0,68,67,65,0,63,0,62,63,65,0,60,0,0,0]};
+</script>
+<script src="../_inti/inti.js"></script>
+</body>
+</html>
