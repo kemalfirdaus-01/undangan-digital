@@ -96,3 +96,13 @@ footer .pas{font:clamp(38px,11vw,54px)/1.1 var(--f-nama);color:var(--acc);margin
 .muncul{opacity:0;transform:translateY(24px);transition:opacity .9s,transform .9s}
 .muncul.on{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.muncul{opacity:1;transform:none;transition:none}#sampul{transition:none}#musik.on svg{animation:none}}
+/* Eksklusif: pintu terbuka, kelopak */
+#sampul.pintu{background:transparent}
+#sampul .daun{position:absolute;top:0;bottom:0;width:50.5%;z-index:1;background:var(--pintu-bg,var(--bg2));transition:transform 1.5s cubic-bezier(.7,0,.3,1)}
+#sampul .daun.ki{left:0;border-right:1.5px solid var(--acc)}#sampul .daun.ka{right:0;border-left:1.5px solid var(--acc)}
+#sampul.pintu .isi,#sampul.pintu .hiasan{z-index:2;transition:opacity .5s}
+#sampul.pintu.buka{transform:none;opacity:1}
+#sampul.pintu.buka .daun.ki{transform:translateX(-101%)}#sampul.pintu.buka .daun.ka{transform:translateX(101%)}
+#sampul.pintu.buka .isi,#sampul.pintu.buka .hiasan{opacity:0}
+.kelopak{position:fixed;top:-24px;z-index:45;width:14px;height:10px;border-radius:70% 0 70% 0;background:var(--kelopak,var(--acc));opacity:.75;pointer-events:none;animation:jatuh linear infinite;transform:scale(var(--s))}
+@keyframes jatuh{to{transform:translate(var(--dx),110vh) rotate(540deg) scale(var(--s))}}
